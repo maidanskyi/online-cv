@@ -3,19 +3,18 @@
 #
 
 sidebar:
-  about: False # set to False or comment line if you want to remove the "how to use?" in the sidebar
-  education: True # set to False if you want education in main section instead of in sidebar
+  about: False
+  education: True
 
   # Profile information
   name: Roman Maidanskyi
-  tagline: Node.js Developer
-  avatar: profile.jpg # profile.png  #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
+  tagline: DevOps
+  avatar: profile.jpg
 
   # Sidebar links
   email: maidanskiy.roman@gmail.com
   linkedin: roman-maidanskiy
   github: maidanskyi
-  twitter: "@Maidanskiy"
 
   languages:
     - idiom: Ukrainian
@@ -24,206 +23,84 @@ sidebar:
     - idiom: English
       level: Intermediate
 
-    - idiom: Russian
-      level: Professional
-
-  interests:
-    - item: Chess
-      link:
-
-    - item: Fishing
-      link:
-
-    - item: Politics
-      link:
-
-    - item: Football
-      link:
-
-career-profile:
-  title: Career Profile
-  summary: |
-    I am a software developer with 4 years of experience specializing in backend development.
-    Experienced with all stages of the development cycle for dynamic projects.
-    I'm a hardworking and dedicated person, love to explore, always have a big hunger for new knowledge.
-    I love to inspire other people around me and get inspired by them.
-    Realist for life.
-
 education:
-  - degree: Bachelor's degree of mathematics
+  - degree: Certified Kubernetes Administrator (CKA)
+    university: The Linux Foundation
+    time: Apr 2023 - Apr 2026
+    details: |
+      Credential ID: **LF-bkh6bhj1ab** ([Verify on Linux Foundation](https://training.linuxfoundation.org/certification/verify/))
+
+  - degree: Bachelor's Degree in Applied Mathematics
     university: Vasyl Stefanyk Precarpathian National University
     time: 2005 - 2010
     details:
 
-  - degree: Python Basic
-    university: IT Cluster
-    time: 2017 - 2017
-    details:
-
-  - degree: DevOps Basic
-    university: IT Cluster
-    time: 2019 - 2019
-    details:
+career-profile:
+  title: Engineering Value & Profile
+  summary: |
+    DevOps & Infrastructure Engineer with 10 years in IT—combining 5+ years of production cloud
+    operations (AWS, Kubernetes, Terraform) with 5 years of backend software engineering.
+    I eliminate operational bottlenecks by building custom automation and self-service tooling,
+    backed by strong algorithmic thinking (Big O, memory/compute efficiency) and TDD discipline.
+    Proven experience managing multi-account AWS infrastructure, Kubernetes platforms, observability
+    stacks, and security governance—enabling engineering teams to ship faster with minimal manual toil.
 
 experiences:
-  - role: Backend Developer
-    time: 2020 - Present
-    company: Avenga, RMarkBio project
+  - role: DevOps Engineer
+    time: 2021 - Present
+    company: 1NCE
     details: |
-      It is a health care project.
-      I'm working with Node.js and GraphQL, REST API.
-      I'm responsible for FTS search on this project (Postgres, CouchbaseDB).
+      Managing production AWS infrastructure, Kubernetes platforms, and internal developer tooling for
+      a global IoT connectivity provider.
 
-      - Heroku
-      - Docker
-      - PostgreSQL
-      - Couchbase DB
-      - Full Text Search
-      - Typescript
-      - GraphQL
+      - **ChatOps & Self-Service Access Automation (Go, Slack API, Azure/AWS):** Built an end-to-end Slack
+      workflow replacing manual Jira Service Desk tickets for cloud access requests (AWS accounts, Azure groups,
+      CRUD operations). Implemented user verification, message encryption, database audit logging, automated
+      owner approvals in Slack, and a second repository-aware bot that generates ready-to-merge MRs—reducing
+      engineering intervention to code review and deploy.
+      - **Supply Chain & Dependency Drift Monitoring (Go, Docker, Helm, ArgoCD):** Developed and deployed a containerized
+      service that tracks version drift across public and internal Docker images and Helm charts, delivering structured
+      weekly Slack reports to prevent technical debt and security vulnerabilities.
+      - **Cloud Infrastructure & Networking (Terraform, AWS):** Provisioned and maintained core AWS resources via IaC—VPCs,
+      subnets, routing tables, Security Groups, ENIs, EC2, Auto Scaling Groups, load balancers, ElastiCache, OpenSearch, and
+      Lambda.
+      - **Security & Access Governance:** Enforced IAM role-based access (AssumeRole / Trust Policies) and **IRSA** across
+      Kubernetes workloads with zero static credentials; managed multi-account access (accounts, groups, permission sets)
+      via Terraform in AWS Organizations and integrated **Trivy** image scanning into GitLab CI/CD.
+      - **Kubernetes & Observability:** Administered production clusters and operators (**External Secrets Operator**,
+      **ExternalDNS**, **Prometheus Operator**); architected long-term monitoring and alerting with **Prometheus, Grafana,
+      and Thanos**.
+
+  - role: Senior Backend Developer
+    time: 2020 - 2021
+    company: Avenga (RMarkBio Project)
+    details: |
+      Worked on backend REST APIs and high-volume medical data ingestion pipelines (Node.js, TypeScript, PostgreSQL, CouchbaseDB).
+      - Diagnosed critical Full-Text Search bottlenecks caused by heavy `jsonb` indexing in PostgreSQL and misused
+      relational/document data models (driving RAM consumption up to 500 GB).
+      - Built and demonstrated a working **Proof of Concept (POC) for migrating search workloads to OpenSearch**,
+      benchmarking query latency and resource footprint to present a viable, cost-effective architectural solution to the engineering team.
 
   - role: Backend Developer
     time: 2019 - 2020
-    company: Newfire Partners, USA
+    company: Newfire Partners (PrismHR Project)
     details: |
-      On this project I worked with Node.js and GraphQL
-
-      - AWS App Sync
-      - AWS Lambda
-      - Docker
-      - PostgreSQL
-      - Typescript
-      - GraphQL
-      - Apollo
-      - Apollo Federation
+      Contributed to modernizing a large-scale US legacy HR/Payroll platform (migrating from a 1990s file-based
+      database to cloud microservices).
+      - Built distributed microservices using **Node.js, TypeScript, Apollo GraphQL Federation, AppSync,
+      and PostgreSQL** following strict **Test-Driven Development (TDD)** practices within a mature Scrum process.
 
   - role: Backend Developer
     time: 2018 - 2019
-    company: NovaPoshta, UKR
+    company: Nova Poshta
     details: |
-      I was working on the creation of courier delivery service for Nova Poshta company
-
-        - Google Cloud Platform
-        - Kubernetes
-        - Docker
-        - MySQL
-        - Express
-        - Typescript
-        - Inversify
-        - RxJS
-        - Google Pub/Sub
-        - OSRM
-        - Lodash
+      Engineered reactive backend microservices for courier and operator logistics platforms on **GCP and Kubernetes**.
+      - Implemented real-time route recalculation and live event streaming to frontend clients using **TypeScript, RxJS,
+      Server-Sent Events (SSE), Google Pub/Sub, MySQL, and OSRM**.
 
   - role: Backend Developer
-    time: 2017 - 2018
-    company: Pocket Doctor, RUS
+    time: 2016 - 2018
+    company: Early Commercial Projects
     details: |
-      iOS, Android, Web applications which provide opportunity to get highly skilled consultation with any doctor at any time
-
-        - Express
-        - Typescript
-        - MySQL
-        - Docker
-        - Kubernetes
-        - Minikube
-        - Kibana
-        - Grafana
-        - ElasticSearch
-        - Lodash
-
-  - role: Backend Developer
-    time: 2017 - 2017
-    company: AiZ, SAU
-    details: |
-      REST API for iOS mobile application
-
-        - Express
-        - Facebook API
-        - IBM Watson Personality Insights
-        - Heroku
-        - MongoDB
-
-  - role: Backend Developer
-    time: 2017 - 2017
-    company: Private person, CHN
-    details: |
-      A chatbot for a shipping company that helps its clients to order products
-      from most popular American websites and delivers the purchases
-      to their native country. The chatbot’s main feature was to process
-      customer orders using NLP (natural language processing)
-
-        - Smooch.io
-        - DialogFlow(API.ai)
-        - MongoDB
-        - ZincAPI
-        - AWS EC2
-
-  - role: Backend Developer
-    time: 2016 - 2017
-    company: TVISO, ESP
-    details: |
-      Created a lot of web crawlers for the company(https://es.tviso.com)
-      which works in VOD (video on demand) industry
-
-        - PhantomJS
-        - CasperJS
-
-  - role: Backend Developer
-    time: 2016 - 2016
-    company: Private person, EST
-    details: |
-      It’s a chatbot for Instagram promotion business.
-      The chatbot’s main feature was to process customer orders
-
-        - Express.js
-        - Smooch.io
-        - Google API
-        - Facebook API
-        - PayPal
-
-  - role: Backend Developer
-    time: 2016 - 2016
-    company: Private person, GBR
-    details: |
-      It’s an online social networking service. The service enables
-      its users to define their social type based on their Twitter feed
-
-        - Express.js
-        - Twitter API
-        - Watson Personality Insights
-
-  - role: Backend Developer
-    time: 2016 - 2016
-    company: Private person, USA
-    details: |
-      I've created a simplified sustainability platform, that helps
-      businesses measure, market and manages their company and product
-      sustainability. The main feature of this project was to creating
-      waterfall effect for DB data. Thanks to RethinkDB and Socket.io that was easy
-
-        - Express.js
-        - Socket.io
-        - RethinkDB
-
-skills:
-  title: Skills &amp; Proficiency
-
-  toolset:
-    - name: Node.js & Express.js
-      level: 98%
-
-    - name: Typescript
-      level: 90%
-
-    - name: Relational database
-      level: 90%
-
-    - name: RxJS
-      level: 90%
-
-    - name: Lodash
-      level: 95%
-
-    - name: Python
-      level: 60%
+      Rapidly delivered production REST APIs, real-time web services, chat bots, and data-processing pipelines under tight
+      deadlines (Node.js, Express, TypeScript, Docker, Kubernetes, Elasticsearch, MongoDB).
