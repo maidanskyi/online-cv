@@ -3,227 +3,227 @@
 #
 
 sidebar:
-    about: False # set to False or comment line if you want to remove the "how to use?" in the sidebar
-    education: True # set to False if you want education in main section instead of in sidebar
+  about: False # set to False or comment line if you want to remove the "how to use?" in the sidebar
+  education: True # set to False if you want education in main section instead of in sidebar
 
-    # Profile information
-    name: Roman Maidanskyi
-    tagline: Node.js Developer
-    avatar: profile.png  #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
+  # Profile information
+  name: Roman Maidanskyi
+  tagline: Node.js Developer
+  avatar: profile.jpg # profile.png  #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
 
-    # Sidebar links
-    email: maidanskiy.roman@gmail.com
-    linkedin: roman-maidanskiy
-    github: maidanskyi
-    twitter: '@Maidanskiy'
+  # Sidebar links
+  email: maidanskiy.roman@gmail.com
+  linkedin: roman-maidanskiy
+  github: maidanskyi
+  twitter: "@Maidanskiy"
 
-    languages:
-      - idiom: Ukrainian
-        level: Native
+  languages:
+    - idiom: Ukrainian
+      level: Native
 
-      - idiom: English
-        level: Intermediate
+    - idiom: English
+      level: Intermediate
 
-      - idiom: Russian
-        level: Professional
+    - idiom: Russian
+      level: Professional
 
-    interests:
-      - item: Chess
-        link:
+  interests:
+    - item: Chess
+      link:
 
-      - item: Fishing
-        link:
+    - item: Fishing
+      link:
 
-      - item: Politics
-        link:
+    - item: Politics
+      link:
 
-      - item: Football
-        link:
+    - item: Football
+      link:
 
 career-profile:
-    title: Career Profile
-    summary: |
-      I am a software developer with 4 years of experience specializing in backend development.
-      Experienced with all stages of the development cycle for dynamic projects.
-      I'm a hardworking and dedicated person, love to explore, always have a big hunger for new knowledge.
-      I love to inspire other people around me and get inspired by them.
-      Realist for life.
+  title: Career Profile
+  summary: |
+    I am a software developer with 4 years of experience specializing in backend development.
+    Experienced with all stages of the development cycle for dynamic projects.
+    I'm a hardworking and dedicated person, love to explore, always have a big hunger for new knowledge.
+    I love to inspire other people around me and get inspired by them.
+    Realist for life.
 
 education:
-    - degree: Bachelor's degree of mathematics
-      university: Vasyl Stefanyk Precarpathian National University
-      time: 2005 - 2010
-      details:
+  - degree: Bachelor's degree of mathematics
+    university: Vasyl Stefanyk Precarpathian National University
+    time: 2005 - 2010
+    details:
 
-    - degree: Python Basic
-      university: IT Cluster
-      time: 2017 - 2017
-      details:
+  - degree: Python Basic
+    university: IT Cluster
+    time: 2017 - 2017
+    details:
 
-    - degree: DevOps Basic
-      university: IT Cluster
-      time: 2019 - 2019
-      details:
+  - degree: DevOps Basic
+    university: IT Cluster
+    time: 2019 - 2019
+    details:
 
 experiences:
-    - role: Backend Developer
-      time: 2020 - Present
-      company: Avenga, RMarkBio project
-      details: |
-        It is a health care project.
-        I'm working with Node.js and GraphQL, REST API.
-        I'm responsible for FTS search on this project (Postgres, CouchbaseDB).
+  - role: Backend Developer
+    time: 2020 - Present
+    company: Avenga, RMarkBio project
+    details: |
+      It is a health care project.
+      I'm working with Node.js and GraphQL, REST API.
+      I'm responsible for FTS search on this project (Postgres, CouchbaseDB).
 
+      - Heroku
+      - Docker
+      - PostgreSQL
+      - Couchbase DB
+      - Full Text Search
+      - Typescript
+      - GraphQL
+
+  - role: Backend Developer
+    time: 2019 - 2020
+    company: Newfire Partners, USA
+    details: |
+      On this project I worked with Node.js and GraphQL
+
+      - AWS App Sync
+      - AWS Lambda
+      - Docker
+      - PostgreSQL
+      - Typescript
+      - GraphQL
+      - Apollo
+      - Apollo Federation
+
+  - role: Backend Developer
+    time: 2018 - 2019
+    company: NovaPoshta, UKR
+    details: |
+      I was working on the creation of courier delivery service for Nova Poshta company
+
+        - Google Cloud Platform
+        - Kubernetes
+        - Docker
+        - MySQL
+        - Express
+        - Typescript
+        - Inversify
+        - RxJS
+        - Google Pub/Sub
+        - OSRM
+        - Lodash
+
+  - role: Backend Developer
+    time: 2017 - 2018
+    company: Pocket Doctor, RUS
+    details: |
+      iOS, Android, Web applications which provide opportunity to get highly skilled consultation with any doctor at any time
+
+        - Express
+        - Typescript
+        - MySQL
+        - Docker
+        - Kubernetes
+        - Minikube
+        - Kibana
+        - Grafana
+        - ElasticSearch
+        - Lodash
+
+  - role: Backend Developer
+    time: 2017 - 2017
+    company: AiZ, SAU
+    details: |
+      REST API for iOS mobile application
+
+        - Express
+        - Facebook API
+        - IBM Watson Personality Insights
         - Heroku
-        - Docker
-        - PostgreSQL
-        - Couchbase DB
-        - Full Text Search
-        - Typescript
-        - GraphQL
+        - MongoDB
 
-    - role: Backend Developer
-      time: 2019 - 2020
-      company: Newfire Partners, USA
-      details: |
-        On this project I worked with Node.js and GraphQL
+  - role: Backend Developer
+    time: 2017 - 2017
+    company: Private person, CHN
+    details: |
+      A chatbot for a shipping company that helps its clients to order products
+      from most popular American websites and delivers the purchases
+      to their native country. The chatbot’s main feature was to process
+      customer orders using NLP (natural language processing)
 
-        - AWS App Sync
-        - AWS Lambda
-        - Docker
-        - PostgreSQL
-        - Typescript
-        - GraphQL
-        - Apollo
-        - Apollo Federation
+        - Smooch.io
+        - DialogFlow(API.ai)
+        - MongoDB
+        - ZincAPI
+        - AWS EC2
 
-    - role: Backend Developer
-      time: 2018 - 2019
-      company: NovaPoshta, UKR
-      details: |
-        I was working on the creation of courier delivery service for Nova Poshta company
+  - role: Backend Developer
+    time: 2016 - 2017
+    company: TVISO, ESP
+    details: |
+      Created a lot of web crawlers for the company(https://es.tviso.com)
+      which works in VOD (video on demand) industry
 
-          - Google Cloud Platform
-          - Kubernetes
-          - Docker
-          - MySQL
-          - Express
-          - Typescript
-          - Inversify
-          - RxJS
-          - Google Pub/Sub
-          - OSRM
-          - Lodash
+        - PhantomJS
+        - CasperJS
 
-    - role: Backend Developer
-      time: 2017 - 2018
-      company: Pocket Doctor, RUS
-      details: |
-        iOS, Android, Web applications which provide opportunity to get highly skilled consultation with any doctor at any time
+  - role: Backend Developer
+    time: 2016 - 2016
+    company: Private person, EST
+    details: |
+      It’s a chatbot for Instagram promotion business.
+      The chatbot’s main feature was to process customer orders
 
-          - Express
-          - Typescript
-          - MySQL
-          - Docker
-          - Kubernetes
-          - Minikube
-          - Kibana
-          - Grafana
-          - ElasticSearch
-          - Lodash
+        - Express.js
+        - Smooch.io
+        - Google API
+        - Facebook API
+        - PayPal
 
-    - role: Backend Developer
-      time: 2017 - 2017
-      company: AiZ, SAU
-      details: |
-        REST API for iOS mobile application
+  - role: Backend Developer
+    time: 2016 - 2016
+    company: Private person, GBR
+    details: |
+      It’s an online social networking service. The service enables
+      its users to define their social type based on their Twitter feed
 
-          - Express
-          - Facebook API
-          - IBM Watson Personality Insights
-          - Heroku
-          - MongoDB
+        - Express.js
+        - Twitter API
+        - Watson Personality Insights
 
-    - role: Backend Developer
-      time: 2017 - 2017
-      company: Private person, CHN
-      details: |
-        A chatbot for a shipping company that helps its clients to order products
-        from most popular American websites and delivers the purchases
-        to their native country. The chatbot’s main feature was to process
-        customer orders using NLP (natural language processing)
+  - role: Backend Developer
+    time: 2016 - 2016
+    company: Private person, USA
+    details: |
+      I've created a simplified sustainability platform, that helps
+      businesses measure, market and manages their company and product
+      sustainability. The main feature of this project was to creating
+      waterfall effect for DB data. Thanks to RethinkDB and Socket.io that was easy
 
-          - Smooch.io
-          - DialogFlow(API.ai)
-          - MongoDB
-          - ZincAPI
-          - AWS EC2
-
-    - role: Backend Developer
-      time: 2016 - 2017
-      company: TVISO, ESP
-      details: |
-        Created a lot of web crawlers for the company(https://es.tviso.com)
-        which works in VOD (video on demand) industry
-
-          - PhantomJS
-          - CasperJS
-
-    - role: Backend Developer
-      time: 2016 - 2016
-      company: Private person, EST
-      details: |
-        It’s a chatbot for Instagram promotion business.
-        The chatbot’s main feature was to process customer orders
-
-          - Express.js
-          - Smooch.io
-          - Google API
-          - Facebook API
-          - PayPal
-
-    - role: Backend Developer
-      time: 2016 - 2016
-      company: Private person, GBR
-      details: |
-        It’s an online social networking service. The service enables
-        its users to define their social type based on their Twitter feed
-
-          - Express.js
-          - Twitter API
-          - Watson Personality Insights
-
-    - role: Backend Developer
-      time: 2016 - 2016
-      company: Private person, USA
-      details: |
-        I've created a simplified sustainability platform, that helps
-        businesses measure, market and manages their company and product
-        sustainability. The main feature of this project was to creating
-        waterfall effect for DB data. Thanks to RethinkDB and Socket.io that was easy
-
-          - Express.js
-          - Socket.io
-          - RethinkDB
+        - Express.js
+        - Socket.io
+        - RethinkDB
 
 skills:
-    title: Skills &amp; Proficiency
+  title: Skills &amp; Proficiency
 
-    toolset:
-      - name: Node.js & Express.js
-        level: 98%
+  toolset:
+    - name: Node.js & Express.js
+      level: 98%
 
-      - name: Typescript
-        level: 90%
+    - name: Typescript
+      level: 90%
 
-      - name: Relational database
-        level: 90%
+    - name: Relational database
+      level: 90%
 
-      - name: RxJS
-        level: 90%
+    - name: RxJS
+      level: 90%
 
-      - name: Lodash
-        level: 95%
+    - name: Lodash
+      level: 95%
 
-      - name: Python
-        level: 60%
+    - name: Python
+      level: 60%
